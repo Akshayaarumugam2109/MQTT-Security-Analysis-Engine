@@ -1,0 +1,68 @@
+[
+    {
+        "device_id": "home",
+        "topic": "home/light",
+        "payload": "light_on",
+        "timestamp": "2026-03-13 08:39:33"
+    },
+    {
+        "device_id": "home",
+        "topic": "home/light",
+        "payload": "light_off",
+        "timestamp": "2026-03-13 08:39:37"
+    },
+    {
+        "device_id": "home",
+        "topic": "home/door",
+        "payload": "door_locked",
+        "timestamp": "2026-03-13 08:39:41"
+    },
+    {
+        "device_id": "home",
+        "topic": "home/door",
+        "payload": "door_unlocked",
+        "timestamp": "2026-03-13 08:39:45"
+    },
+    {
+        "device_id": "home",
+        "topic": "home/door",
+        "payload": "door_unlocked",
+        "timestamp": "2026-03-13 08:39:49"
+    },
+    {
+        "device_id": "home",
+        "topic": "home/door",
+        "payload": "door_locked",
+        "timestamp": "2026-03-13 08:39:53"
+    },
+    {
+        "device_id": "home",
+        "topic": "home/light",
+        "payload": "light_on",
+        "timestamp": "2026-03-13 08:39:57"
+    },
+    {
+        "device_id": "home",
+        "topic": "home/door",
+        "payload": "door_locked",
+        "timestamp": "2026-03-13 08:40:01"
+    },
+    {
+        "device_id": "home",
+        "topic": "home/door",
+        "payload": "door_locked",
+        "timestamp": "2026-03-13 08:40:05"
+    },
+    {
+        "device_id": "home",
+        "topic": "home/light",
+        "payload": "light_off",
+        "timestamp": "2026-03-13 08:40:09"
+    },
+    {
+        "device_id": "home",
+        "topic": "home/motion",
+        "payload": "motion_detected",
+        "timestamp": "2026-03-13 08:40:13"
+    }
+]
