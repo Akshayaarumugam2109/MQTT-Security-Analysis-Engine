@@ -1,9 +1,8 @@
 {
     "home": {
         "topics": [
-            "home/device",
             "home/temperature"
         ],
-        "messages": 546
+        "messages": 207
     }
 }
